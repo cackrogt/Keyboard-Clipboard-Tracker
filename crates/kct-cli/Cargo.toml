@@ -1,0 +1,15 @@
+[package]
+name = "kct-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "kct"
+path = "src/main.rs"
+
+[dependencies]
+kct-core = { path = "../kct-core" }
+kct-windows = { path = "../kct-windows" }
+kct-storage = { path = "../kct-storage" }
+clap = { version = "4", features = ["derive", "env"] }

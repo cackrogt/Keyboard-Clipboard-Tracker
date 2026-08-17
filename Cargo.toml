@@ -1,0 +1,13 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/kct-core",
+    "crates/kct-windows",
+    "crates/kct-storage",
+    "crates/kct-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
